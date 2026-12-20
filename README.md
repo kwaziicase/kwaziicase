@@ -15,7 +15,7 @@
 [TWT ](https://x.com/soapyselkie)┄  [STRAWPAGE](https://kwaziicase.straw.page/)┆︎[ATABOOK ](https://kwaziicase.atabook.org/?page=1).ᐟ]
 
 # ˙ . ꒷ 🍙 . 𖦹˙— 🐈‍⬛ BYI
-feel free to  C + H! I don't mind, im usually playing with friends!! I will disclose that I AM antiharassment, I tend to prefer darkshippers to not follow me, but IDM interaction and conversation so long as it's respectful and not rude.
+feel free to  C + H! I don't mind, im usually playing with friends!! I will disclose that I AM antiharassment, I tend to prefer darkshippers to not follow me, but IDM interaction and conversation so long as it's respectful and not rude. I am not an "anti" I am fine with being friends with darkshippers time to time so long as they don't overstep my boundaries. ^.^
 
 **_INT IF YOU R A OSOSAN FAN OR RNM FAN!_**
 
