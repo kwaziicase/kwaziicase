@@ -15,9 +15,9 @@
 [TWT ](https://x.com/soapyselkie)┄  [STRAWPAGE](https://kwaziicase.straw.page/)┆︎[ATABOOK ](https://kwaziicase.atabook.org/?page=1).ᐟ]
 
 # ˙ . ꒷ 🍙 . 𖦹˙— 🐈‍⬛ BYI
-feel free to  C + H! I don't mind, im usually playing with friends!!
+feel free to  C + H! I don't mind, im usually playing with friends!! I will disclose that I AM antiharassment, I tend to prefer darkshippers to not follow me, but IDM interaction and conversation so long as it's respectful and not rude.
 
-**_INT IF YOU R A OSOMATSU FAN!_**
+**_INT IF YOU R A OSOSAN FAN OR RNM FAN!_**
 
 
 <img width="2048" height="320" alt="Image" src="https://github.com/user-attachments/assets/784fb4b9-0e34-4309-af98-b1ed8d52c74a" />
